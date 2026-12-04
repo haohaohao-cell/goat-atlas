@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T15:15:00.000Z",
-  "checkedAt": "2026-12-04T07:42:27.895Z",
+  "updatedAt": "2026-12-04T20:30:00.000Z",
+  "checkedAt": "2026-12-04T20:38:43.928Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -10,8 +10,8 @@
     {
       "competition": "Saudi Pro League（联赛）",
       "team": "Al-Nassr",
-      "appearances": 119,
-      "goals": 110
+      "appearances": 120,
+      "goals": 111
     },
     {
       "competition": "International（国家队）",
@@ -25,10 +25,16 @@
       "date": "2026-12-04",
       "competition": "Pro League",
       "opponent": "Al Qadsiah",
-      "score": "-",
-      "result": "D",
-      "goals": 0,
-      "ronaldoGoals": [],
+      "score": "1-0",
+      "result": "W",
+      "goals": 1,
+      "ronaldoGoals": [
+        {
+          "minute": "61",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ],
       "venue": "Al-Awwal Park",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     },
@@ -214,6 +220,11 @@
   ],
   "latest": [
     {
+      "date": "2026-12-04",
+      "title": "对阵 Al Qadsiah 进球",
+      "detail": "Pro League · 1-0 · 1 球（61'）"
+    },
+    {
       "date": "2026-11-20",
       "title": "对阵 Al-Ahli 进球",
       "detail": "Pro League · 1-3 · 1 球（14'）"
@@ -227,11 +238,6 @@
       "date": "2026-10-23",
       "title": "对阵 Al Faisaly 进球",
       "detail": "Pro League · 3-1 · 1 球（49'）"
-    },
-    {
-      "date": "2026-10-09",
-      "title": "对阵 Al-Diriyah 进球",
-      "detail": "Pro League · 3-0 · 1 球（23'）"
     }
   ]
 }
