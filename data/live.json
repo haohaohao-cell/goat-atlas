@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-28T15:15:00.000Z",
-  "checkedAt": "2026-11-28T19:52:27.218Z",
+  "checkedAt": "2026-12-04T07:42:27.895Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -21,6 +21,17 @@
     }
   ],
   "recentMatches": [
+    {
+      "date": "2026-12-04",
+      "competition": "Pro League",
+      "opponent": "Al Qadsiah",
+      "score": "-",
+      "result": "D",
+      "goals": 0,
+      "ronaldoGoals": [],
+      "venue": "Al-Awwal Park",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
+    },
     {
       "date": "2026-11-28",
       "competition": "Pro League",
@@ -149,34 +160,9 @@
       "ronaldoGoals": [],
       "venue": "King Abdullah Sports City Stadium",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
-    {
-      "date": "2026-08-28",
-      "competition": "Pro League",
-      "opponent": "Al Taawoun",
-      "score": "2-1",
-      "result": "W",
-      "goals": 1,
-      "ronaldoGoals": [
-        {
-          "minute": "50",
-          "penalty": false,
-          "ownGoal": false
-        }
-      ],
-      "venue": "Al-Awwal Park",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-04",
-      "competition": "Pro League",
-      "opponent": "Al Qadsiah",
-      "venue": "Al-Awwal Park",
-      "home": true,
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
     {
       "date": "2026-12-12",
       "competition": "Pro League",
@@ -215,6 +201,14 @@
       "opponent": "Al-Fateh",
       "venue": "Prince Abdullah bin Jalawi Stadium",
       "home": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
+    },
+    {
+      "date": "2027-01-11",
+      "competition": "King's Cup",
+      "opponent": "Al-Kholood",
+      "venue": "Al-Awwal Park",
+      "home": true,
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     }
   ],
