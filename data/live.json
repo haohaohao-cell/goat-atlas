@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-04T20:30:00.000Z",
-  "checkedAt": "2026-12-04T20:38:43.928Z",
+  "checkedAt": "2026-12-09T10:54:49.326Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -11,7 +11,7 @@
       "competition": "Saudi Pro League（联赛）",
       "team": "Al-Nassr",
       "appearances": 120,
-      "goals": 111
+      "goals": 112
     },
     {
       "competition": "International（国家队）",

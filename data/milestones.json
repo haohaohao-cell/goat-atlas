@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-08",
   "note": "只追踪 Wikipedia 生涯统计表 / 国家队页面可核实的数据；俱乐部与国家队拆分公开，不估算、不预测达成日期。",
   "items": [
     {
@@ -67,7 +67,7 @@
       "id": "al-nassr-120-league-goals",
       "title": "Al-Nassr 120 个联赛进球",
       "category": "Al-Nassr",
-      "current": 111,
+      "current": 112,
       "target": 120,
       "unit": "球",
       "description": "只统计沙特联赛，不含杯赛和亚冠。",
