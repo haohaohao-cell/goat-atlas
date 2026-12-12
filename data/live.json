@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-04T20:30:00.000Z",
-  "checkedAt": "2026-12-09T10:54:49.326Z",
+  "checkedAt": "2026-12-12T09:20:01.393Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -21,6 +21,17 @@
     }
   ],
   "recentMatches": [
+    {
+      "date": "2026-12-12",
+      "competition": "Pro League",
+      "opponent": "Al-Shabab",
+      "score": "-",
+      "result": "D",
+      "goals": 0,
+      "ronaldoGoals": [],
+      "venue": "Al-Awwal Park",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
+    },
     {
       "date": "2026-12-04",
       "competition": "Pro League",
@@ -155,28 +166,9 @@
       ],
       "venue": "Al-Awwal Park",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
-    {
-      "date": "2026-09-05",
-      "competition": "Pro League",
-      "opponent": "Al-Ittihad",
-      "score": "1-2",
-      "result": "L",
-      "goals": 0,
-      "ronaldoGoals": [],
-      "venue": "King Abdullah Sports City Stadium",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-12",
-      "competition": "Pro League",
-      "opponent": "Al-Shabab",
-      "venue": "Al-Awwal Park",
-      "home": true,
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
     {
       "date": "2026-12-16",
       "competition": "Pro League",
