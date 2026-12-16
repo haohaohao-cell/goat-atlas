@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-12T19:09:00.000Z",
-  "checkedAt": "2026-12-13T04:13:36.141Z",
+  "checkedAt": "2026-12-16T08:26:51.659Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -21,6 +21,17 @@
     }
   ],
   "recentMatches": [
+    {
+      "date": "2026-12-16",
+      "competition": "Pro League",
+      "opponent": "Al-Fayha",
+      "score": "-",
+      "result": "D",
+      "goals": 0,
+      "ronaldoGoals": [],
+      "venue": "Majmaah Sports City Stadium",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
+    },
     {
       "date": "2026-12-12",
       "competition": "Pro League",
@@ -155,34 +166,9 @@
       "ronaldoGoals": [],
       "venue": "Prince Mohamed bin Fahd Stadium",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
-    {
-      "date": "2026-09-09",
-      "competition": "Pro League",
-      "opponent": "Abha",
-      "score": "2-1",
-      "result": "W",
-      "goals": 1,
-      "ronaldoGoals": [
-        {
-          "minute": "22",
-          "penalty": false,
-          "ownGoal": false
-        }
-      ],
-      "venue": "Al-Awwal Park",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-16",
-      "competition": "Pro League",
-      "opponent": "Al-Fayha",
-      "venue": "Majmaah Sports City Stadium",
-      "home": false,
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
     {
       "date": "2026-12-20",
       "competition": "Super Cup",
