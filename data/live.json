@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16T19:00:00.000Z",
-  "checkedAt": "2026-12-16T20:57:23.410Z",
+  "checkedAt": "2026-12-20T04:38:17.377Z",
   "provider": "Wikipedia (fallback)",
   "status": "fallback",
   "season": "2026-27",
@@ -21,6 +21,17 @@
     }
   ],
   "recentMatches": [
+    {
+      "date": "2026-12-20",
+      "competition": "Super Cup",
+      "opponent": "Al-Kholood",
+      "score": "-",
+      "result": "D",
+      "goals": 0,
+      "ronaldoGoals": [],
+      "venue": "Jaber Al-Ahmad International Stadium",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
+    },
     {
       "date": "2026-12-16",
       "competition": "Pro League",
@@ -161,28 +172,9 @@
       ],
       "venue": "Al-Awwal Park",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
-    {
-      "date": "2026-09-12",
-      "competition": "Pro League",
-      "opponent": "Al-Khaleej",
-      "score": "1-1",
-      "result": "D",
-      "goals": 0,
-      "ronaldoGoals": [],
-      "venue": "Prince Mohamed bin Fahd Stadium",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
     }
   ],
   "fixtures": [
-    {
-      "date": "2026-12-20",
-      "competition": "Super Cup",
-      "opponent": "Al-Kholood",
-      "venue": "Jaber Al-Ahmad International Stadium",
-      "home": true,
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season"
-    },
     {
       "date": "2027-01-01",
       "competition": "Pro League",
